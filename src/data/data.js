@@ -1,0 +1,51 @@
+
+export const data = [
+  {
+    min: 0,
+    max: 18.49,
+    classification: "Below 18.5",
+    info: "Underweight",
+    obesity: "0",
+    infoclass: "medium",
+  },
+  {
+    min: 18.5,
+    max: 24.99,
+    classification: "18.5 - 24.9",
+    info: "Normal weight",
+    obesity: "0",
+    infoclass: "good",
+  },
+  {
+    min: 25,
+    max: 29.99,
+    classification: "25.0 - 29.9",
+    info: "Overweight",
+    obesity: "0",
+    infoclass: "warning",
+  },
+  {
+    min: 30,
+    max: 34.99,
+    classification: "30.0 - 34.9",
+    info: "Obesity class I",
+    obesity: "1",
+    infoclass: "bad",
+  },
+  {
+    min: 35,
+    max: 39.99,
+    classification: "35.0 - 39.9",
+    info: "Obesity class II",
+    obesity: "2",
+    infoclass: "bad",
+  },
+  {
+    min: 40,
+    max: Infinity,
+    classification: "40.0 or above",
+    info: "Obesity class III",
+    obesity: "3",
+    infoclass: "bad",
+  },
+];
